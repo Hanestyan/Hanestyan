@@ -1,0 +1,89 @@
+{
+  "username": "Hanestyan",
+  "badge": "AI & SOFTWARE DEVELOPER",
+  "name": {
+    "first": "Lugas Madya",
+    "last": "Hanestyan"
+  },
+  "tagline": "AI, Machine Learning, Computer Vision, and Web app",
+  "location": "Surabaya, East Java, Indonesia",
+  "website": {
+    "label": "linkedin.com/in/lugas-madya",
+    "url": "https://www.linkedin.com/in/lugas-madya/"
+  },
+  "heatmap": {
+    "title_prefix": "Every day,",
+    "title_accent": "in monochrome",
+    "footer_label": "REFRESHED DAILY"
+  },
+  "stats": {
+    "eyebrow": "THE LAST 12 MONTHS ON GITHUB"
+  },
+  "categories": [
+    {
+      "id": "ai-vision",
+      "label": "AI & VISION",
+      "filter_type": "languages",
+      "languages": ["Python", "Jupyter Notebook"],
+      "description_template": "{count} use Python for Machine Learning, Computer Vision, & Data.",
+      "url": "https://github.com/Hanestyan?tab=repositories&language=python",
+      "bg_color": "#111111",
+      "text_color": "#FAFAFA",
+      "muted_color": "#D4D4D8"
+    },
+    {
+      "id": "engineering",
+      "label": "ENGINEERING",
+      "filter_type": "languages",
+      "languages": ["TypeScript", "JavaScript", "Java"],
+      "description_template": "{count} use TypeScript, JavaScript, or Java for Web & Backend.",
+      "url": "https://github.com/Hanestyan?tab=repositories&language=typescript",
+      "bg_color": "#3F3F46",
+      "text_color": "#FAFAFA",
+      "muted_color": "#E4E4E7"
+    },
+    {
+      "id": "explore",
+      "label": "EXPLORE",
+      "filter_type": "total",
+      "languages": [],
+      "description_template": "My public projects span {lang_count} languages on GitHub.",
+      "url": "https://github.com/Hanestyan?tab=repositories",
+      "bg_color": "#E4E4E7",
+      "text_color": "#111111",
+      "muted_color": "#52525B"
+    }
+  ],
+  "featured_projects": [
+    {
+      "id": "kiwit-ai",
+      "name": "KiWit AI",
+      "description": "Edge AI mobile app for urban tree trunk health screening to mitigate fallen-tree risks.",
+      "stack": "Dart · YOLO · ONNX",
+      "dot_color": "#111111",
+      "url": "https://github.com/ahmadsyahani/KiWit-App"
+    },
+    {
+      "id": "lariska-ai",
+      "name": "LARISKA (AI Sales Agent)",
+      "description": "Sales Brain untuk UMKM via WhatsApp chat & voice note dengan negosiasi hingga checkout.",
+      "stack": "TypeScript · Next.js · Python · PGSQL",
+      "dot_color": "#52525B",
+      "url": "https://github.com/Almoesz1/lariska-ai"
+    },
+    {
+      "id": "sentravision",
+      "name": "SentraVision",
+      "description": "Shoplifting detection and classification system optimized to run on edge devices.",
+      "stack": "TensorFlow · PyTorch · YOLOv8 · MobileNetV2",
+      "dot_color": "#A1A1AA",
+      "url": "https://github.com/Hanestyan/Shoplifting-detection"
+    }
+  ],
+  "footer": {
+    "website_label": "LinkedIn",
+    "website_url": "https://www.linkedin.com/in/lugas-madya/",
+    "github_label": "GitHub",
+    "github_url": "https://github.com/Hanestyan"
+  }
+}
